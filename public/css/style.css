@@ -1,0 +1,21 @@
+body {
+    background-color: #fffaf2;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #d35400;
+}
+
+.card {
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+footer {
+    margin-top: 50px;
+}
